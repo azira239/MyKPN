@@ -1,30 +1,46 @@
-/vendor/
-node_modules/
-npm-debug.log
-yarn-error.log
+/vendor
+/node_modules
+.env
+.env.backup
+.env.production
 
-# Laravel 4 specific
+/public/build
+/public/hot
+/public/storage
+
+/storage/*.key
+/storage/pail
+
 bootstrap/compiled.php
 app/storage/
 
-# Laravel 5 & Lumen specific
-public/storage
-public/hot
-
-# Laravel 5 & Lumen specific with changed public path
-public_html/storage
-public_html/hot
-
-storage/*.key
-.env
 Homestead.yaml
 Homestead.json
 /.vagrant
-.phpunit.result.cache
 
-/public/build
-/storage/pail
-.env.backup
-.env.production
-.phpactor.json
+.phpunit.result.cache
+.phpunit.cache
+
 auth.json
+
+npm-debug.log
+yarn-error.log
+yarn.lock
+package-lock.json
+package-lock.log
+
+docker-compose.override.yml
+
+/.fleet
+/.idea
+/.vscode
+
+/public/css
+/public/js
+/public/mix-manifest.json
+
+# Allow assets tertentu
+!/public/assets/*
+/public/assets/js
+/public/assets/css
+/public/assets/vendor
