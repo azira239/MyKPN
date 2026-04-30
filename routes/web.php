@@ -25,6 +25,7 @@ Route::get('/auth/register-basic', $controller_path . '\authentications\Register
 
 // Login Controller
 Route::get('/', [LoginController::class, 'showLogin'])->name('login');
+Route::get('/login', [LoginController::class, 'showLogin']);
 Route::post('/login', [LoginController::class, 'login'])->name('login.process');
 Route::post('/logout', [LoginController::class, 'logout'])->name('logout');
 
@@ -112,7 +113,7 @@ Route::get('org', [OrgController::class, 'index'])->name('org.index');
 Route::get('org/tree', [OrgController::class, 'tree'])->name('org.tree');
 
 // ✅ tambah node baru
-Route::post('org/node', [OrganizationController::class, 'store'])->name('org.node.store');
+Route::post('org/node', [OrgController::class, 'store'])->name('org.node.store');
 
 Route::post('org/store', [OrgController::class, 'store'])->name('org.store');
 
