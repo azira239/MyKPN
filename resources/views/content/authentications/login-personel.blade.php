@@ -367,7 +367,7 @@ html, body {
 
 .input-group input {
     width: 100%;
-    padding: 15px 16px 15px 46px;
+    padding: 15px 46px 15px 46px;
     border-radius: 12px;
     border: 1.5px solid #e2e8f0;
     outline: none;
